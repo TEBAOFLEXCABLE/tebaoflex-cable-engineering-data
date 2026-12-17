@@ -1,0 +1,20 @@
+factor_type,condition_code,description,value,standard_reference
+drum_layer,unwound_free_air,Straight trailing or unwound in free air (0 layers),1.00,DIN VDE 0298-4
+drum_layer,drum_1_layer,Monospiral or cylindrical cable drum (1 energized layer),0.80,DIN VDE 0298-4 Table 27
+drum_layer,drum_2_layers,Cylindrical reeling drum (2 energized layers),0.61,DIN VDE 0298-4 Table 27
+drum_layer,drum_3_layers,Cylindrical reeling drum (3 energized layers),0.49,DIN VDE 0298-4 Table 27
+drum_layer,drum_4_layers,Cylindrical reeling drum (4 energized layers),0.42,DIN VDE 0298-4 Table 27
+drum_layer,drum_5_layers,Cylindrical reeling drum (5 energized layers),0.38,DIN VDE 0298-4 Table 27
+drum_layer,festoon_bundled,Bundled overhead crane festoon trolley loops,0.75,Engineering Practice / VDE 0298-4
+ambient_90c_epr,amb_20c,Ambient air 20 C (90 C EPR / HEPR insulation),1.08,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_25c,Ambient air 25 C (90 C EPR / HEPR insulation),1.04,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_30c,Ambient air 30 C reference (90 C EPR / HEPR insulation),1.00,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_35c,Ambient air 35 C (90 C EPR / HEPR insulation),0.96,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_40c,Ambient air 40 C (90 C EPR / HEPR insulation),0.91,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_45c,Ambient air 45 C (90 C EPR / HEPR insulation),0.87,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_50c,Ambient air 50 C (90 C EPR / HEPR insulation),0.82,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_55c,Ambient air 55 C (90 C EPR / HEPR insulation),0.76,IEC 60364 / DIN VDE 0298-4
+ambient_90c_epr,amb_60c,Ambient air 60 C (90 C EPR / HEPR insulation),0.71,IEC 60364 / DIN VDE 0298-4
+ambient_60c_rubber,amb_30c,Ambient air 30 C reference (60 C rubber H07RN-F),1.00,DIN VDE 0298-4
+ambient_60c_rubber,amb_40c,Ambient air 40 C (60 C rubber H07RN-F),0.82,DIN VDE 0298-4
+ambient_60c_rubber,amb_50c,Ambient air 50 C (60 C rubber H07RN-F),0.58,DIN VDE 0298-4

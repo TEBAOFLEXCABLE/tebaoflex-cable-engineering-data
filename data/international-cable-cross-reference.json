@@ -1,0 +1,232 @@
+{
+  "dataset": "TEBAOFLEX International Industrial Cable Standard Cross-Reference",
+  "version": "2026.12",
+  "license": "CC-BY-4.0",
+  "source_calculator": "https://tebaoflexrubbercable.com/cable-engineering-calculator/",
+  "source_datasheets": "https://tebaoflexrubbercable.com/technical-datasheets/",
+  "publisher": "Jiangsu TEBAOFLEX Special Cable Co., Ltd.",
+  "records": [
+    {
+      "id": "nsshou",
+      "primary_designation": "NSSHÖU / NSSHOU / NSSHOEU",
+      "standard": "DIN VDE 0250-812",
+      "region": "Europe (DIN VDE)",
+      "division": "Mining & Heavy Mobile Power",
+      "voltage_rating": "0.6/1 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "3GI3 EPR / 5GM5 PCP (Yellow)",
+      "functional_equivalents": [
+        "ICEA Type W (2 kV)",
+        "ICEA Type G-GC (2 kV)",
+        "BS 6708 Type 7",
+        "AS/NZS 1802 Type 209",
+        "JIS 2PNCT (heavy duty)"
+      ],
+      "substitution_caveat": "NSSHÖU is unscreened (use NSSHÖU-3E or NSSHCOEU when individual screens are required). Type G-GC adds a 2000 V rating and dedicated ground-check pilot core.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/nsshoeu-0-6-1kv-heavy-duty-rubber-mining-cable/"
+    },
+    {
+      "id": "ntscgewou",
+      "primary_designation": "(N)TSCGEWÖU / NTSCGEWOU / (N)TSCGEWOEU",
+      "standard": "DIN VDE 0250-813",
+      "region": "Europe (DIN VDE)",
+      "division": "Medium-Voltage Mining & Reeling",
+      "voltage_rating": "3.6/6 kV to 20/35 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "Triple-extruded 3GI3 EPR / 5GM3 or 5GM5 PCP",
+      "functional_equivalents": [
+        "ICEA S-75-381 Type SHD-GC (5 kV-25 kV)",
+        "AS/NZS 2802 Types 409/440/455",
+        "JIS H-3PNCT (3.3/6.6 kV)"
+      ],
+      "substitution_caveat": "Verify earth-core layout (3+3 split earth vs 3C+2G+GC) and minimum drum bending diameter (typically 10-12x OD for MV reeling).",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/ntscgewou-flexible-trailing-cable-mining-tunnelling-power-supply-vde-0250-813-3-6-6kv-20-35kv/"
+    },
+    {
+      "id": "shd-gc",
+      "primary_designation": "Type SHD-GC (2 kV - 25 kV)",
+      "standard": "ICEA S-75-381 / MSHA",
+      "region": "North America (ICEA / UL)",
+      "division": "Medium-Voltage Mining Trailing",
+      "voltage_rating": "2 kV to 25 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "90 C EPR / Copper-Nylon Braid Shield / CPE or TPU",
+      "functional_equivalents": [
+        "DIN VDE 0250-813 (N)TSCGEWÖU",
+        "AS/NZS 2802 Types 409/441/455",
+        "BS 6708 Type 7S / 11"
+      ],
+      "substitution_caveat": "Includes individual conductor braid shields and a yellow ground-check (GC) pilot wire for ground-fault monitor relays.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/"
+    },
+    {
+      "id": "g-gc",
+      "primary_designation": "Type G-GC & Type W",
+      "standard": "ICEA S-75-381 / UL 1650",
+      "region": "North America (ICEA / UL)",
+      "division": "Portable Mining Power",
+      "voltage_rating": "2000 V",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "90 C EPR / Reinforced CPE or TSE Jacket",
+      "functional_equivalents": [
+        "DIN VDE 0250-812 NSSHÖU-J / NSSHÖU-O (0.6/1 kV)",
+        "EN 50525 H07RN-F (lighter industrial only)"
+      ],
+      "substitution_caveat": "Standard 0.6/1 kV NSSHÖU cannot replace 2000 V Type G-GC on circuits above 1000 V without voltage upgrade and GC pilot confirmation.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/type-g-gc-2kv-mining-power-cable-with-reinforced-tse-jacket-tebaoflex/"
+    },
+    {
+      "id": "2pnct-3pnct",
+      "primary_designation": "2PNCT / 2PNCT-B / 3PNCT",
+      "standard": "JIS C 3327 / JCS 4363",
+      "region": "Japan / Asia-Pacific Ports (JIS)",
+      "division": "Port Crane Reeling & Festoon",
+      "voltage_rating": "600 V - 0.6/1 kV",
+      "conductor_temp_c": 80,
+      "insulation_sheath": "EP Rubber / Chloroprene (PCP) Cabtyre Sheath",
+      "functional_equivalents": [
+        "DIN VDE 0250-814 (N)SHTOEU-J (reeling)",
+        "EN 50525-2-21 H07RN-F (non-reeling)",
+        "DIN VDE NGFLGÖU (flat festoon)"
+      ],
+      "substitution_caveat": "For motorized STS/RTG drum reeling, specify cord-braid reinforced 2PNCT-B, RE-2PNCT, CUR-3PNCT, or (N)SHTOEU rather than unreinforced standard cabtyre.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/"
+    },
+    {
+      "id": "h-3pnct",
+      "primary_designation": "H-3PNCT / FG-RE-3PNCT (MV)",
+      "standard": "JCS 4363 / JIS C 3327",
+      "region": "Japan / Asia-Pacific Ports (JIS)",
+      "division": "Medium-Voltage Port Crane Reeling",
+      "voltage_rating": "3.3 kV & 6.6 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "Triple-extruded EP Rubber / Aramid Anti-Torsion / Double PCP",
+      "functional_equivalents": [
+        "DIN VDE 0250-813 (N)TSCGEWÖU (3.6/6 kV & 6/10 kV)",
+        "ICEA Type SHD-GC 5 kV / 8 kV (reeling grade)"
+      ],
+      "substitution_caveat": "Confirm integrated optical fiber count (6F/12F SM/MM), aramid anti-torsion rating, and travel speed up to 240 m/min.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/h-3pnct-fg-re-3pnct-3-3kv-6-6kv-mv-crane-reeling-cable/"
+    },
+    {
+      "id": "h07rn-f",
+      "primary_designation": "H07RN-F / H07RN8-F (AD8)",
+      "standard": "EN 50525-2-21 / IEC 60245-4",
+      "region": "Europe / International (EN / IEC)",
+      "division": "General Flexible Rubber Power",
+      "voltage_rating": "450/750 V",
+      "conductor_temp_c": 60,
+      "insulation_sheath": "EI4 EPR / EM2 Polychloroprene",
+      "functional_equivalents": [
+        "UL 62 SOOW (600 V)",
+        "JIS 2PNCT (600 V)",
+        "BS 7919",
+        "DIN VDE NSSHÖU (mining upgrade)"
+      ],
+      "substitution_caveat": "Standard H07RN-F is rated 60 C mobile and not designed for high-tension motorized reel drums; specify H07RN8-F for permanent AD8 water immersion.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/h07rn-f-450-750v-heavy-duty-flexible-rubber-cable-tebaoflex/"
+    },
+    {
+      "id": "soow",
+      "primary_designation": "SOOW / SJOOW Portable Cord",
+      "standard": "UL 62 / CSA C22.2 No. 49",
+      "region": "North America (UL / CSA)",
+      "division": "Portable Industrial Cord",
+      "voltage_rating": "600 V / 300 V",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "90 C EPDM / Oil- & Weather-Resistant CPE",
+      "functional_equivalents": [
+        "EN 50525-2-21 H07RN-F (450/750 V)",
+        "H05RN-F (300/500 V)",
+        "JIS 2PNCT (600 V)"
+      ],
+      "substitution_caveat": "Uses AWG sizing and UL 62 compound tests; verify local AHJ inspection rules before substituting metric H07RN-F.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/soow-sjoow-portable-cord/"
+    },
+    {
+      "id": "dlo-2kv",
+      "primary_designation": "DLO 2000 V (Diesel Locomotive Cable)",
+      "standard": "UL 44 RHH/RHW-2 / AAR S-501 / ICEA S-95-658",
+      "region": "North America (UL / ICEA)",
+      "division": "Single-Core Extra-Flexible Power & BESS",
+      "voltage_rating": "2000 V",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "Class I Rope-Lay Tinned Copper / 90 C EPR / XL-CPE",
+      "functional_equivalents": [
+        "DIN VDE 0250-602 NSGAFÖU (1.8/3 kV)",
+        "IEEE 1580 Type P single-core",
+        "EN 50264-3-1"
+      ],
+      "substitution_caveat": "Fine-stranded Class I DLO conductor OD is larger than Class B building wire; specify compatible flared-barrel crimp lugs.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/dlo-2kv-flexible-diesel-locomotive-cable/"
+    },
+    {
+      "id": "mining-vfd",
+      "primary_designation": "Mining VFD 2 kV (3+3+GC Symmetrical EMC)",
+      "standard": "ICEA S-75-381 / DIN VDE 0250",
+      "region": "Global Industrial / Mining",
+      "division": "EMC Variable Frequency Drive",
+      "voltage_rating": "2000 V / 0.6/1 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "90 C EPR / Foil + 85% Min Tinned Copper Braid / CPE or TPU",
+      "functional_equivalents": [
+        "DIN VDE (N)SHTOEU-EMV",
+        "(N)TSCGEWÖU-EMV",
+        "2PNCT-SB / 3PNCT-SB (600 V)",
+        "RFOU-VFD (offshore)"
+      ],
+      "substitution_caveat": "Symmetrical 3-phase + 3-split-ground geometry plus foil and copper braid shield is required to suppress bearing currents and common-mode EMI.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/mining-vfd-cable-2kv-3-3-gc-shielded/"
+    },
+    {
+      "id": "rfou",
+      "primary_designation": "RFOU (P1/P8) Flame-Retardant Offshore",
+      "standard": "NEK 606 / IEC 60092-353",
+      "region": "North Sea / Global Offshore (NEK 606)",
+      "division": "Offshore Oil, Gas & Marine",
+      "voltage_rating": "0.6/1 kV to 18/30 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "EPR / TCWB Armor / Halogen-Free SHF2 MUD Sheath",
+      "functional_equivalents": [
+        "BS 6883 / BS 7917",
+        "IEEE 1580 Type P armored",
+        "IEC 60092-353 TFOU / MGCG"
+      ],
+      "substitution_caveat": "Requires mud-resistant thermoset SHF2 outer sheath per NEK 606 drilling-mud immersion tests.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/"
+    },
+    {
+      "id": "bfou",
+      "primary_designation": "BFOU (P5/P12) Fire-Resistant Offshore",
+      "standard": "NEK 606 / IEC 60331",
+      "region": "North Sea / Global Offshore (NEK 606)",
+      "division": "Offshore Fire-Survival Circuit Integrity",
+      "voltage_rating": "0.6/1 kV & 150/250 V",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "Mica-Glass Fire Barrier / EPR / TCWB / SHF2 MUD",
+      "functional_equivalents": [
+        "BS 7917 fire-resistant offshore",
+        "IEEE 1580 Type P fire-resistant"
+      ],
+      "substitution_caveat": "Adds mica-glass tape for IEC 60331 circuit integrity during hydrocarbon fires (ESD valves, fire pumps); never substitute non-mica RFOU.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/"
+    },
+    {
+      "id": "as-nzs",
+      "primary_designation": "AS/NZS 1802 / 2802 Types 209-455",
+      "standard": "AS/NZS 1802 & AS/NZS 2802",
+      "region": "Australia / New Zealand",
+      "division": "Underground Coal & Open-Cut Mining",
+      "voltage_rating": "1.1 kV to 22 kV",
+      "conductor_temp_c": 90,
+      "insulation_sheath": "EPR / Conductive Elastomer or Copper-Braid Screen / Heavy PCP or TPU",
+      "functional_equivalents": [
+        "DIN VDE 0250-813 (N)TSCGEWÖU",
+        "ICEA S-75-381 Type SHD-GC",
+        "BS 6708 Type 7M / 11"
+      ],
+      "substitution_caveat": "Australian mine regulations specify exact semiconductive/conductive elastomer screen impedance and pilot core geometry.",
+      "datasheet_url": "https://tebaoflexrubbercable.com/as-nzs-mining-cables/"
+    }
+  ]
+}
