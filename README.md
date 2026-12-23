@@ -16,6 +16,11 @@ Maintained by the engineering team at **[Jiangsu TEBAOFLEX Special Cable Co., Lt
 | [`data/din-vde-0298-4-reel-drum-derating.csv`](data/din-vde-0298-4-reel-drum-derating.csv) | CSV | DIN VDE 0298-4 Table 27 multi-layer cable reeling drum reduction factors (`1–5 layers`, festoon) and ambient temperature correction (`20 °C`–`60 °C`) |
 | [`data/international-cable-cross-reference.csv`](data/international-cable-cross-reference.csv) | CSV | 13 core industrial cable families mapped across DIN VDE, ICEA/UL, JIS C 3327, EN/IEC, NEK 606, BS, and AS/NZS with substitution caveats |
 | [`data/international-cable-cross-reference.json`](data/international-cable-cross-reference.json) | JSON | Structured JSON version of the 13-family cross-reference dataset for BOM automation and engineering scripts |
+| [`data/shd-gc-2kv-35kv-dimensions-ampacity.csv`](data/shd-gc-2kv-35kv-dimensions-ampacity.csv) | CSV | ICEA S-75-381 `Type SHD-GC` 2 kV–35 kV shielded mining trailing cable OD, weight, EPR wall, grounding & 90 °C ampacity |
+| [`data/type-g-gc-2kv-ampacity-od-weight.csv`](data/type-g-gc-2kv-ampacity-od-weight.csv) | CSV | ICEA S-75-381 / UL 1650 `Type G-GC` 2000 V portable mining cable (`8 AWG`–`500 kcmil`) OD, weight, bend radius & ampacity |
+| [`data/dlo-2kv-14awg-1111kcmil-ampacity.csv`](data/dlo-2kv-14awg-1111kcmil-ampacity.csv) | CSV | UL 44 RHH/RHW-2 `DLO` 2000 V flexible power cable (`14 AWG`–`1111.1 kcmil`) stranding, OD, 90 °C & 75 °C terminal ampacity |
+| [`data/pnct-2pnct-3pnct-jis-c-3327-sizes.csv`](data/pnct-2pnct-3pnct-jis-c-3327-sizes.csv) | CSV | JIS C 3327 / JCS 4363 `2PNCT`, `3PNCT`, `2PNCT-SB`, `2PNCT-H-U` & `H-3PNCT` 6.6 kV crane cable sizes & bend radii |
+| [`data/nek-606-rfou-bfou-06-1kv-specs.csv`](data/nek-606-rfou-bfou-06-1kv-specs.csv) | CSV | NEK 606 `RFOU (P1/P8)` vs `BFOU (P5/P12)` IEC 60331 fire-resistant SHF2 MUD offshore OD, weight & 45 °C ampacity |
 | [`standards/din-vde-0250-nsshou-ntscgewou.md`](standards/din-vde-0250-nsshou-ntscgewou.md) | Markdown | DIN VDE 0250-812 `NSSHÖU (NSSHOU / NSSHOEU)` & DIN VDE 0250-813 `(N)TSCGEWÖU (NTSCGEWOU / NTSCGEWOEU)` reference |
 | [`standards/jis-c-3327-2pnct-3pnct-crane-cables.md`](standards/jis-c-3327-2pnct-3pnct-crane-cables.md) | Markdown | JIS C 3327 / JCS 4363 `2PNCT`, `2PNCT-B`, `3PNCT`, and `H-3PNCT` (600 V – 6.6 kV) port crane cable reference |
 | [`standards/icea-s-75-381-shd-gc-dlo-mining-cables.md`](standards/icea-s-75-381-shd-gc-dlo-mining-cables.md) | Markdown | ICEA S-75-381 `Type SHD-GC` (2 kV–25 kV), `Type G-GC`, `Mining VFD 3+3+GC`, and `UL 44 DLO 2000 V` reference |
@@ -44,8 +49,9 @@ Maintained by the engineering team at **[Jiangsu TEBAOFLEX Special Cable Co., Lt
 |---|---|---|---|---|
 | **NSSHÖU / NSSHOU / NSSHOEU** | DIN VDE 0250-812 | `0.6/1 kV` | ICEA Type W / G-GC (2 kV); BS 6708 Type 7; AS/NZS 1802 Type 209 | [NSSHÖU Specs](https://tebaoflexrubbercable.com/product/nsshoeu-0-6-1kv-heavy-duty-rubber-mining-cable/) |
 | **(N)TSCGEWÖU / NTSCGEWOU** | DIN VDE 0250-813 | `3.6/6–20/35 kV` | ICEA Type SHD-GC (5–25 kV); AS/NZS 2802 Types 409–455; JIS H-3PNCT | [(N)TSCGEWÖU Specs](https://tebaoflexrubbercable.com/product/ntscgewou-flexible-trailing-cable-mining-tunnelling-power-supply-vde-0250-813-3-6-6kv-20-35kv/) |
-| **Type SHD-GC** | ICEA S-75-381 | `2–25 kV` | DIN VDE 0250-813 (N)TSCGEWÖU; AS/NZS 2802; BS 6708 Type 7S/11 | [SHD-GC 5 kV Specs](https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/) |
-| **2PNCT / 2PNCT-B / 3PNCT** | JIS C 3327 | `600 V–0.6/1 kV` | DIN VDE 0250-814 (N)SHTOEU-J; EN 50525 H07RN-F (non-reeling) | [2PNCT / 3PNCT Specs](https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/) |
+| **Type SHD-GC** | ICEA S-75-381 | `2–35 kV` | DIN VDE 0250-813 (N)TSCGEWÖU; AS/NZS 2802; BS 6708 Type 7S/11 | [SHD-GC 2–35 kV Hub](https://tebaoflexrubbercable.com/shd-gc-cable/) |
+| **Type G-GC** | ICEA S-75-381 / UL 1650 | `2000 V` | DIN VDE 0250-812 NSSHÖU; AS/NZS 1802 Type 209 | [Type G-GC 2 kV Specs](https://tebaoflexrubbercable.com/product/type-g-gc-2kv-mining-power-cable-with-reinforced-tse-jacket-tebaoflex/) |
+| **PNCT / 2PNCT / 3PNCT** | JIS C 3327 | `600 V–6.6 kV` | DIN VDE 0250-814 (N)SHTOEU-J; EN 50525 H07RN-F (non-reeling) | [PNCT Series Hub](https://tebaoflexrubbercable.com/pnct-2pnct-3pnct-rubber-cable-series/) |
 | **H-3PNCT / FG-RE-3PNCT** | JCS 4363 | `3.3 & 6.6 kV` | DIN VDE 0250-813 (N)TSCGEWÖU (3.6/6 & 6/10 kV); SHD-GC 5/8 kV | [H-3PNCT Specs](https://tebaoflexrubbercable.com/product/h-3pnct-fg-re-3pnct-3-3kv-6-6kv-mv-crane-reeling-cable/) |
 | **H07RN-F / H07RN8-F** | EN 50525-2-21 | `450/750 V` | UL 62 SOOW (600 V); JIS 2PNCT (600 V); BS 7919 | [H07RN-F Specs](https://tebaoflexrubbercable.com/product/h07rn-f-450-750v-heavy-duty-flexible-rubber-cable-tebaoflex/) |
 | **DLO 2000 V** | UL 44 / AAR S-501 | `2000 V` | DIN VDE 0250-602 NSGAFÖU (1.8/3 kV); IEEE 1580 Type P | [DLO 2 kV Specs](https://tebaoflexrubbercable.com/product/dlo-2kv-flexible-diesel-locomotive-cable/) |
@@ -74,6 +80,7 @@ node tools/voltage_drop_derating.mjs --voltage 6600 --current 95 --length 250 --
 - **Downloadable PDF Technical Datasheets:** https://tebaoflexrubbercable.com/technical-datasheets/
 - **DIN VDE 0250 Cables Hub:** https://tebaoflexrubbercable.com/din-vde-cables/
 - **UL / CSA / ICEA / MSHA Cables Hub:** https://tebaoflexrubbercable.com/ul-csa-icea-cables/
+- **SHD-GC 2 kV – 35 kV Mining Trailing Cable Hub:** https://tebaoflexrubbercable.com/shd-gc-cable/
 - **JIS PNCT / 2PNCT / 3PNCT Port Crane Hub:** https://tebaoflexrubbercable.com/pnct-2pnct-3pnct-rubber-cable-series/
 - **Medium-Voltage Flexible Cables (3.6/6 kV – 25 kV):** https://tebaoflexrubbercable.com/medium-voltage-flexible-cables/
 - **Global Export Delivery Cases (28+ Projects):** https://tebaoflexrubbercable.com/global-cable-application-cases/

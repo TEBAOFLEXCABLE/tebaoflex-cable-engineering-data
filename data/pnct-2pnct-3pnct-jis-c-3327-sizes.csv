@@ -1,0 +1,16 @@
+# Reference: https://tebaoflexrubbercable.com/pnct-2pnct-3pnct-rubber-cable-series/
+# Standard: JIS C 3327 / JCS 4363 (2PNCT / 3PNCT 600V & H-3PNCT 6.6kV EPR / Chloroprene Cabtyre Cables)
+series,voltage_v,cores_x_mm2,nom_od_mm,weight_kg_km,ampacity_80c_a,min_bend_fixed_mm,min_bend_reel_mm,spec_url
+2PNCT,600,3x5.5,16.5,410,49,99,132,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+2PNCT,600,3x8,18.5,530,61,111,148,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+2PNCT,600,3x14,22.0,790,88,132,176,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+2PNCT,600,3x22,25.5,1120,115,153,204,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+3PNCT,600,3x38,31.5,1840,162,189,252,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+3PNCT,600,3x60,37.0,2680,217,222,296,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+3PNCT,600,3x100,45.5,4210,298,273,364,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+3PNCT,600,3x150,53.0,5980,395,318,424,https://tebaoflexrubbercable.com/product/jis-c-3327-2pnct-3pnct-600v-crane-reeling-festoon-cable/
+2PNCT-SB,600,12x2.0,23.5,760,18,141,188,https://tebaoflexrubbercable.com/product/2pnct-sb-3pnct-sb-shielded-crane-spreader-festoon-cable/
+2PNCT-H-U,600,30x3.5,41.0,2480,22,246,328,https://tebaoflexrubbercable.com/product/600v-2pnct-h-u-30x3-5mm%c2%b2-rubber-reeling-cable-rtg-baloney-cable-for-reeling-system/
+H-3PNCT,6600,3x22+3E,45.0,2950,121,360,450,https://tebaoflexrubbercable.com/product/h-3pnct-fg-re-3pnct-3-3kv-6-6kv-mv-crane-reeling-cable/
+H-3PNCT,6600,3x50+3E,53.5,4520,196,428,535,https://tebaoflexrubbercable.com/product/h-3pnct-fg-re-3pnct-3-3kv-6-6kv-mv-crane-reeling-cable/
+FG-RE-3PNCT,6600,3x50+3E+6FO,56.0,4780,196,448,560,https://tebaoflexrubbercable.com/product/h-3pnct-fg-re-3pnct-3-3kv-6-6kv-mv-crane-reeling-cable/

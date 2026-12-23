@@ -1,0 +1,25 @@
+# Reference: https://tebaoflexrubbercable.com/shd-gc-cable/
+# Standard: ICEA S-75-381 / NEMA WC 58 / CSA C22.2 No. 96 (Type SHD-GC 2kV to 35kV, 90C EPR, 40C Ambient Free Air)
+voltage_kv,power_cores_awg,metric_eq_mm2,epr_insulation_mil,grounds_2x_awg,gc_pilot_awg,nom_od_in,nom_od_mm,weight_lb_kft,weight_kg_km,ampacity_90c_a,spec_url
+2,6 AWG,13.30,70,10 AWG,10 AWG,1.29,32.8,1040,1548,93,https://tebaoflexrubbercable.com/product/shd-gc-mining-cable-tebaoflex/
+2,4 AWG,21.15,70,8 AWG,10 AWG,1.40,35.6,1330,1979,122,https://tebaoflexrubbercable.com/product/shd-gc-mining-cable-tebaoflex/
+2,2 AWG,33.62,70,6 AWG,10 AWG,1.58,40.1,1820,2708,159,https://tebaoflexrubbercable.com/product/shd-gc-mining-cable-tebaoflex/
+2,1/0 AWG,53.49,80,5 AWG,8 AWG,1.87,47.5,2610,3884,211,https://tebaoflexrubbercable.com/product/shd-gc-mining-cable-tebaoflex/
+2,4/0 AWG,107.20,80,2 AWG,8 AWG,2.30,58.4,4390,6533,321,https://tebaoflexrubbercable.com/product/shd-gc-mining-cable-tebaoflex/
+5,4 AWG,21.15,110,8 AWG,8 AWG,1.68,42.7,1690,2515,122,https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/
+5,2 AWG,33.62,110,6 AWG,8 AWG,1.87,47.5,2240,3333,159,https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/
+5,1/0 AWG,53.49,110,5 AWG,8 AWG,2.11,53.6,2980,4435,211,https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/
+5,4/0 AWG,107.20,110,2 AWG,8 AWG,2.56,65.0,4890,7277,321,https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/
+5,350 kcmil,177.30,110,1/0 AWG,8 AWG,3.02,76.7,7280,10834,435,https://tebaoflexrubbercable.com/product/type-shd-gc-5kv-mining-trailing-cable/
+8,2 AWG,33.62,150,6 AWG,8 AWG,2.05,52.1,2540,3780,164,https://tebaoflexrubbercable.com/product/type-shd-gc-8kv-mining-trailing-cable/
+8,2/0 AWG,67.43,150,4 AWG,8 AWG,2.41,61.2,3850,5729,243,https://tebaoflexrubbercable.com/product/type-shd-gc-8kv-mining-trailing-cable/
+8,4/0 AWG,107.20,150,2 AWG,8 AWG,2.72,69.1,5310,7902,321,https://tebaoflexrubbercable.com/product/type-shd-gc-8kv-mining-trailing-cable/
+8,350 kcmil,177.30,150,1/0 AWG,8 AWG,3.20,81.3,7860,11697,435,https://tebaoflexrubbercable.com/product/type-shd-gc-8kv-mining-trailing-cable/
+15,2 AWG,33.62,210,6 AWG,8 AWG,2.42,61.5,3260,4851,164,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+15,2/0 AWG,67.43,210,4 AWG,8 AWG,2.75,69.9,4610,6860,243,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+15,4/0 AWG,107.20,210,2 AWG,8 AWG,3.06,77.7,6180,9197,321,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+15,500 kcmil,253.40,210,2/0 AWG,8 AWG,3.88,98.6,11280,16786,536,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+25,1 AWG,42.41,260,5 AWG,8 AWG,2.88,73.2,4380,6518,191,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+25,4/0 AWG,107.20,260,2 AWG,8 AWG,3.34,84.8,6950,10343,321,https://tebaoflexrubbercable.com/product/type-shd-gc-15kv-25kv-dragline-cable/
+35,1 AWG,42.41,345,5 AWG,8 AWG,3.45,87.6,5920,8810,191,https://tebaoflexrubbercable.com/product/type-shd-gc-35kv-shielded-portable-mining-trailing-dragline-cable/
+35,4/0 AWG,107.20,345,2 AWG,8 AWG,3.92,99.6,8640,12858,321,https://tebaoflexrubbercable.com/product/type-shd-gc-35kv-shielded-portable-mining-trailing-dragline-cable/

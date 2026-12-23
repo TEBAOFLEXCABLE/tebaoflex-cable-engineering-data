@@ -1,0 +1,19 @@
+# Reference: https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/ & https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+# Standard: NEK 606 / IEC 60092-353 (RFOU P1/P8 Flame-Retardant vs BFOU P5/P12 IEC 60331 Fire-Resistant, SHF2 MUD)
+cable_type,nek_code,fire_rating,cores_x_mm2,rfou_nom_od_mm,bfou_nom_od_mm,approx_weight_kg_km,ampacity_90c_45c_amb_a,spec_url
+RFOU,P1/P8,IEC 60332-3-22 Cat A,3x2.5,14.2,,315,24,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,3x2.5,,15.8,360,24,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,3x6,16.8,,485,41,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,3x6,,18.4,540,41,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,4x16,22.8,,1080,74,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,4x16,,24.6,1180,74,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,4x35,28.4,,1960,119,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,4x35,,30.2,2110,119,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,3x70,33.6,,2980,189,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,3x70,,35.4,3160,189,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,4x95,42.5,,4850,224,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,4x95,,44.5,5120,224,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,3x150,45.8,,5720,305,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,3x150,,47.8,6040,305,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
+RFOU,P1/P8,IEC 60332-3-22 Cat A,3x240,56.2,,8840,418,https://tebaoflexrubbercable.com/product/rfou-0-6-1kv-offshore-power-cable-tebaoflex/
+BFOU,P5/P12,IEC 60331 180min + Cat A,3x240,,58.4,9290,418,https://tebaoflexrubbercable.com/product/bfou-0-6-1kv-fire-resistant-power-cable-tebaoflex/
